@@ -1,0 +1,2 @@
+# Econometria
+usos para estágio.
